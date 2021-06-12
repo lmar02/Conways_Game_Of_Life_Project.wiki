@@ -1,0 +1,3 @@
+Hello everyone, 
+
+Now that the console prototype is done. I am excited to announce that I will be creating a more graphically appealing version within Unreal Engine 4. Currently I am still developing my plan of attack and creating the proper high level documentation to help define the scope of the project. I am excited to get creative and show my own personal solutions to the problems I face during this project. If anyone sees any areas of critique within my code feel free to reach out! I would love to hear how I can improve as I continue my educational journey. 
